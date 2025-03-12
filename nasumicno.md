@@ -1,0 +1,1 @@
+Wiki sluzi kako bi napravili plan sta sve mozemo napraviti, ovaj message moze editati bilo ko kasnije kada mu treba.
